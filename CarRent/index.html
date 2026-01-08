@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Rental Website</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Boxicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-[Poppins] text-gray-700">
+
+  <!-- Header -->
+  <header class="fixed w-full top-0 right-0 z-50 flex items-center justify-between bg-[#eeeff1] px-4 sm:px-10 md:px-24 py-3 md:py-4 shadow">
+    <a href="#" class="flex items-center">
+      <img src="img/jeep.png" class="w-8 sm:w-10" />
+    </a>
+
+    <!-- Mobile menu icon -->
+    <div class="bx bx-menu text-2xl cursor-pointer md:hidden" id="menu-icon"></div>
+
+    <!-- Navbar -->
+    <ul class="absolute left-0 right-0 top-[-500px] flex flex-col bg-white shadow md:shadow-none md:static md:flex md:flex-row md:space-x-6 navbar transition-all duration-300">
+      <li><a href="#home" class="px-3 py-2 font-medium hover:text-orange-500 block md:inline-block">Home</a></li>
+      <li><a href="#ride" class="px-3 py-2 font-medium hover:text-orange-500 block md:inline-block">Ride</a></li>
+      <li><a href="#services" class="px-3 py-2 font-medium hover:text-orange-500 block md:inline-block">Services</a></li>
+      <li><a href="#about" class="px-3 py-2 font-medium hover:text-orange-500 block md:inline-block">About</a></li>
+      <li><a href="#reviews" class="px-3 py-2 font-medium hover:text-orange-500 block md:inline-block">Reviews</a></li>
+    </ul>
+
+    <!-- Auth buttons -->
+    <div class="flex space-x-2 header-btn">
+      <a href="#" class="hidden md:inline-block px-4 py-2 font-medium">Sign Up</a>
+      <a href="#" class="px-2 sm:px-4 py-1 sm:py-2 bg-[#474fa0] text-white rounded-lg hover:bg-[#124170] text-sm sm:text-base">Sign In</a>
+    </div>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="home w-full min-h-screen grid grid-cols-1 md:grid-cols-2 place-items-center bg-cover bg-left md:bg-center relative px-4 sm:px-10 md:px-24 py-20" style="background-image: url('img/Car Website – 1@2x.png');">
+    <div class="text">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-wide leading-tight">
+        <span class="text-[#fe5b3d]">Looking</span> for <br /> rent a car?
+      </h1>
+      <p class="mt-4 mb-6 text-gray-600">
+        Lorem ipsum dolor sit amet consectetur adipiscing elit.<br />
+        Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.
+      </p>
+      <div class="flex space-x-4 app-stores">
+        <img src="img/ios.png" class="w-20 sm:w-24 cursor-pointer" />
+        <img src="img/play.png" class="w-20 sm:w-24 cursor-pointer" />
+      </div>
+    </div>
+
+    <!--form-container-->
+    <div class="form-container mt-10 md:mt-0 pt-4 sm:pt-0">
+      <form action="" class="flex flex-wrap gap-4 bg-white p-4 sm:p-6 rounded-lg shadow absolute md:static bottom-1 sm:bottom-8 left-4 sm:left-10 md:left-auto">
+        <div class="flex flex-col flex-1 min-w-[140px]">
+          <span class="font-medium">Location</span>
+          <input type="search" placeholder="Search Places" class="p-2 rounded bg-[#eeeff1] outline-none" />
+        </div>
+        <div class="flex flex-col flex-1 min-w-[140px]">
+          <span class="font-medium">Pick-up Date</span>
+          <input type="date" class="p-2 rounded bg-[#eeeff1] outline-none" />
+        </div>
+        <div class="flex flex-col flex-1 min-w-[140px]">
+          <span class="font-medium">Return Date</span>
+          <input type="date" class="p-2 rounded bg-[#eeeff1] outline-none" />
+        </div>
+        <input type="submit" value="Search" class="px-4 sm:px-6 py-2 text-white rounded cursor-pointer bg-gradient-to-r from-[#fe5b3d] to-[#ffac38] hover:from-[#ffac38] hover:to-[#fe5b3d] transition-all duration-300 text-sm sm:text-base" />
+      </form>
+    </div>
+  </section>
+
+  <!-- Ride -->
+  <section id="ride" class="px-4 sm:px-10 md:px-24 py-16 sm:py-20">
+    <div class="heading text-center">
+      <span class="uppercase font-semibold text-[#fe5b3d] text-sm sm:text-base">How Its Work</span>
+      <h1 class="text-xl sm:text-2xl font-bold mt-2">Rent with 3 Easy Steps</h1>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10 ride-container">
+      <div class="text-center p-6 shadow rounded hover:bg-gradient-to-r hover:from-[#fe5b3d] hover:to-[#ffac38] hover:text-white transition-all duration-300">
+        <i class="bx bxs-map text-5xl p-6 rounded-lg text-[#fe5b3d] bg-[#eeeff1]"></i>
+        <h2 class="text-lg sm:text-xl font-medium mt-4">Choose A Location</h2>
+        <p class="mt-2 text-gray-600">Lorem ipsum dolor sit amet consectetur adipiscing elit.<br />Quisque faucibus ex sapien vitae pellentesque sem placerat.</p>
+      </div>
+      <div class="text-center p-6 shadow rounded hover:bg-gradient-to-r hover:from-[#fe5b3d] hover:to-[#ffac38] hover:text-white transition-all duration-300">
+        <i class="bx bx-calendar-alt text-5xl p-6 rounded-lg text-[#fe5b3d] bg-[#eeeff1]"></i>
+        <h2 class="text-lg sm:text-xl font-medium mt-4">Pick-Up Date</h2>
+        <p class="mt-2 text-gray-600">Lorem ipsum dolor sit amet consectetur adipiscing elit.<br />Quisque faucibus ex sapien vitae pellentesque sem placerat.</p>
+      </div>
+      <div class="text-center p-6 shadow rounded hover:bg-gradient-to-r hover:from-[#fe5b3d] hover:to-[#ffac38] hover:text-white transition-all duration-300">
+        <i class="bx bxs-car bx-flip-horizontal text-5xl p-6 rounded-lg text-[#fe5b3d] bg-[#eeeff1]"></i>
+        <h2 class="text-lg sm:text-xl font-medium mt-4">Book A Car</h2>
+        <p class="mt-2 text-gray-600">Lorem ipsum dolor sit amet consectetur adipiscing elit.<br />Quisque faucibus ex sapien vitae pellentesque sem placerat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="px-4 sm:px-10 md:px-24 py-16 sm:py-20">
+    <div class="heading text-center">
+      <span class="uppercase font-semibold text-[#fe5b3d] text-sm sm:text-base">Best Services</span>
+      <h1 class="text-xl sm:text-2xl font-bold mt-2">Explore Our Top Deals <br /> From Top Rated Dealers</h1>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10 services-container">
+      <!-- Repeatable Box -->
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car1.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car2.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car3.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car4.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car5.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <div class="p-4 rounded-xl shadow hover:shadow-lg transition">
+        <div class="w-full h-40 sm:h-48 rounded-lg overflow-hidden">
+          <img src="img/car6.jpg" class="w-full h-full object-cover" />
+        </div>
+        <p class="border px-2 py-1 w-fit rounded mt-4 text-sm">2017</p>
+        <h3 class="font-medium mt-2">2018 Honda Civic</h3>
+        <h2 class="text-[#fe5b3d] font-semibold text-base sm:text-lg">$5850 | $358 <span class="text-gray-600 text-sm">/month</span></h2>
+        <a href="#" class="block text-center mt-4 bg-[#474fa0] text-white py-2 rounded hover:bg-[#124170]">Rent Now</a>
+      </div>
+      <!-- Duplicate more boxes here -->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="px-4 sm:px-10 md:px-24 py-16 sm:py-20">
+    <div class="heading text-center">
+      <span class="uppercase font-semibold text-[#fe5b3d] text-sm sm:text-base">About Us</span>
+      <h1 class="text-xl sm:text-2xl font-bold mt-2">Best Customer Experience</h1>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center mt-10 about-container text-center md:text-left">
+      <div class="about-img order-2 md:order-1 px-4 md:px-0">
+        <img src="img/about.png" class="w-full" />
+      </div>
+      <div class="about-text order-1 md:order-2">
+        <span class="uppercase font-medium text-[#fe5b3d]">About Us</span>
+        <p class="mt-2 mb-4 text-gray-600">Lorem ipsum dolor sit amet consectetur adipiscing elit.<br />Quisque faucibus ex sapien vitae pellentesque sem placerat.</p>
+        <p class="mb-6 text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, nihil earum laborum commodi quae eum fuga suscipit enim.</p>
+        <a href="#" class="px-6 py-2 bg-[#474fa0] text-white rounded hover:bg-[#124170]">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="px-4 sm:px-10 md:px-24 py-16 sm:py-20">
+    <div class="heading text-center">
+      <span class="uppercase font-semibold text-[#fe5b3d] text-sm sm:text-base">Reviews</span>
+      <h1 class="text-xl sm:text-2xl font-bold mt-2">What Our Customers Say</h1>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10 reviews-container">
+      <div class="flex flex-col items-center text-center p-6 rounded shadow">
+        <div class="rev-img w-16 h-16 sm:w-20 sm:h-20">
+          <img src="img/rev1.jpg" class="w-full h-full rounded-full object-cover border-2 border-[#ffac38]" />
+        </div>
+        <h2 class="text-base sm:text-lg font-semibold mt-4">Handsome Guy</h2>
+        <div class="flex text-[#fe5b3d]">
+          <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+        </div>
+        <p class="mt-2 italic text-gray-600">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      </div>
+      <div class="flex flex-col items-center text-center p-6 rounded shadow">
+        <div class="rev-img w-16 h-16 sm:w-20 sm:h-20">
+          <img src="img/rev2.jpg" class="w-full h-full rounded-full object-cover border-2 border-[#ffac38]" />
+        </div>
+        <h2 class="text-base sm:text-lg font-semibold mt-4">Beard Guy</h2>
+        <div class="flex text-[#fe5b3d]">
+          <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+        </div>
+        <p class="mt-2 italic text-gray-600">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      </div><div class="flex flex-col items-center text-center p-6 rounded shadow">
+        <div class="rev-img w-16 h-16 sm:w-20 sm:h-20">
+          <img src="img/rev3.jpg" class="w-full h-full rounded-full object-cover border-2 border-[#ffac38]" />
+        </div>
+        <h2 class="text-base sm:text-lg font-semibold mt-4">Good Girl</h2>
+        <div class="flex text-[#fe5b3d]">
+          <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+        </div>
+        <p class="mt-2 italic text-gray-600">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      </div>    
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter" class="bg-gradient-to-tr from-[#fe5b3d] to-[#ffac38] flex flex-col items-center py-12 sm:py-16 px-4">
+    <h2 class="text-white text-xl sm:text-2xl font-bold">Subscribe To Newsletter</h2>
+    <div class="flex items-center bg-white rounded mt-6 px-2 py-1 w-72 sm:w-80 md:w-96">
+      <input type="text" placeholder="Enter Your Email" class="flex-1 p-2 outline-none" />
+      <a href="#" class="bg-[#474fa0] text-white px-4 py-2 rounded hover:bg-[#124170]">Subscribe</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="copyright px-4 sm:px-10 md:px-24 py-6 flex flex-col sm:flex-row justify-between items-center text-gray-600 space-y-4 sm:space-y-0">
+    <p class="text-sm sm:text-base">&#169; KnightToon All Right Reserved</p>
+    <div class="social flex space-x-4 text-lg sm:text-xl">
+      <a href="#"><i class="bx bxl-facebook"></i></a>
+      <a href="#"><i class="bx bxl-twitter"></i></a>
+      <a href="#"><i class="bx bxl-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- Scroll Reveal + main.js -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="main.js"></script>
+</body>
+</html>
